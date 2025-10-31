@@ -1,5 +1,12 @@
 # Changelog
 
+## [15.12.3](https://github.com/LazyVim/LazyVim/compare/v15.12.2...v15.12.3) (2025-10-31)
+
+
+### Bug Fixes
+
+* **treesitter:** remove node requirement ([6b52a30](https://github.com/LazyVim/LazyVim/commit/6b52a3059e52eed062b6ff3f56e70cffcbf879fe))
+
 ## [15.12.2](https://github.com/LazyVim/LazyVim/compare/v15.12.1...v15.12.2) (2025-10-26)
 
 
